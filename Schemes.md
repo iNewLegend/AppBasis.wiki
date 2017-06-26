@@ -4,5 +4,5 @@
 | id | increments |
 | email | string |
 | password | string |
- timestamps
-| 1 | 1 |
+| created_at | timestamp |
+| updated_at | timestamp |
