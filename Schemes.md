@@ -1,4 +1,7 @@
 ### Users
-| Name | Type | Default |
-| ------ | ------ | ------ |
-| 1 | 1 | 1|
+| Name | Type |
+| ------ | ------ | 
+| id | increments |
+| email | string |
+| password | string |
+| timestamps | |
