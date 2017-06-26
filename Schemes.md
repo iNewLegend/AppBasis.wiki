@@ -4,5 +4,6 @@
 | id | increments |
 | email | string |
 | password | string |
-| timestamps 
+| timestamps |
+| test |
 
