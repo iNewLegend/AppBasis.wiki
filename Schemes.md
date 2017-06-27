@@ -10,7 +10,7 @@
 
 ### Sessions
 | Name | Type | Length |
-| ------ | ------ | 
+| ------ | ------ | ------ | 
 | id | increments |
 | uid | unsigned integer | 
 | hash | string | 40 |
