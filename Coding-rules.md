@@ -1,13 +1,13 @@
 ### Architectura
 **Services**
-* uses: only models.
+* _uses_: only models.
 
 **Library**
-* uses: only static classes or methods
+* _uses_: only static classes or methods
 
 **Models**
-* functions: provide only logic for the model
-* uses: only laravel eloquent 
+* _functions_: provide only logic for the model
+* _uses_: only laravel eloquent 
 
 **Controllers**
 * avoid: code repeat in other controllers (use library as example)
