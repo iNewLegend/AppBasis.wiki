@@ -10,8 +10,8 @@
 * _uses_: only laravel eloquent 
 
 **Controllers**
-* avoid: code repeat in other controllers (use library as example)
-* desc: kind of bridge between user and everything else.
-* uses: Services, Library , Models
+* _avoid_: code repeat in other controllers (use library as example)
+* _desc_: kind of bridge between user and everything else.
+* _uses_: Services, Library , Models
 
 ***
