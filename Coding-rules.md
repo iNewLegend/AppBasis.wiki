@@ -1,3 +1,4 @@
+### Architectura
 **Services**
 * uses only models.
 
@@ -7,3 +8,5 @@
 **Models**
 * functions: provide only logic for the model
 * uses: only laravel eloquent 
+
+***
